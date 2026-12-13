@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="162 162 700 700" width="700" height="700">
+  <!-- Sofakey app icon. A key cap with a sofa cut out of it. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1C33"/>
+      <stop offset="1" stop-color="#0E101D"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7352"/>
+      <stop offset="1" stop-color="#ED4D45"/>
+    </linearGradient>
+  </defs>
+  
+  <rect x="162" y="162" width="700" height="700" rx="176" fill="url(#coral)"/>
+  <g fill="#14162A" transform="translate(512 528) scale(0.66) translate(-512 -560)">
+    <rect x="262" y="330" width="500" height="250" rx="70"/>
+    <rect x="182" y="450" width="150" height="300" rx="60"/>
+    <rect x="692" y="450" width="150" height="300" rx="60"/>
+    <rect x="262" y="560" width="500" height="150" rx="36"/>
+    <rect x="232" y="720" width="70" height="70" rx="20"/>
+    <rect x="722" y="720" width="70" height="70" rx="20"/>
+  </g>
+</svg>

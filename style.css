@@ -5,8 +5,7 @@ a{color:var(--coral)}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 header{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
-.mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(160deg,var(--coral),var(--coral2));display:grid;place-items:center}
-.mark i{width:12px;height:12px;border-radius:50%;background:#fff;display:block}
+.mark{width:34px;height:34px;display:block}
 nav a{color:var(--mute);text-decoration:none;margin-left:18px;font-size:15px}nav a:hover{color:var(--ink)}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 60px}
 h1{font-size:clamp(36px,6vw,58px);line-height:1.05;margin:0 0 18px;letter-spacing:-.02em}
@@ -23,10 +22,10 @@ h2{font-size:30px;margin:0 0 24px;letter-spacing:-.01em}
 .price{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .price ul{margin:10px 0 0;padding-left:20px;color:var(--mute)}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--coral);letter-spacing:.06em;text-transform:uppercase}
-.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.shots img{width:100%;border-radius:20px}
+.shots{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}.shots img{width:100%;border-radius:20px}
 .doc{max-width:720px;padding:20px 0 60px}.doc h1{font-size:40px}.doc li{margin-bottom:10px}.doc p,.doc li{color:#d6d8e8}
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
 summary{cursor:pointer;font-weight:600}details p{color:var(--mute);margin:10px 0 0}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:14px}
 footer a{color:var(--mute);margin-right:16px}
-@media (max-width:760px){.hero,.price{grid-template-columns:1fr}.grid,.shots{grid-template-columns:1fr}.shot{max-width:280px}nav a{margin-left:12px}}
+@media (max-width:760px){.hero,.price{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)}.shot{max-width:280px}nav a{margin-left:12px}}
